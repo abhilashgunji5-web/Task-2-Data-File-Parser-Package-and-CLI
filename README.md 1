@@ -1,0 +1,30 @@
+# Torodo - Python Development Internship
+
+## Task 2: Data File Parser Package and CLI
+
+### Project Description
+This project is developed using Python to
+read and validate KL3 data files.
+
+### Features
+- Read KL3 data files.
+- Validate record formats.
+- Check checksum values.
+- Identify invalid records.
+- Generate good_lines.csv.
+- Generate broken_lines.csv.
+
+### Technologies Used
+- Python 3
+- CSV
+- Regular Expressions
+- GitHub
+
+### Project Files
+- parser.py
+- test_parser.py
+- growers.csv
+- requirements.txt
+
+### Internship
+Torodo - Python Development Internship
